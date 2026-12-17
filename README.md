@@ -144,4 +144,6 @@ No parameter of the frozen policy was changed.
 
 ## Data and rights
 
+AI assistance. Code, analysis and write-up were developed with Claude (Anthropic) as an AI assistant, directed and reviewed by the team; all results are reproducible from the code in this repository.
+
 Starter code © 2026 Bashir Kazimi and contributors, MIT. HoloTrust additions are also MIT. The vacuum holograms come from the HoloDenoiser release, Zenodo 22226804, CC BY 4.0; cite the release and its paper (see `data/README.md`). No data are committed. The downloader verifies size, MD5 and per-file SHA256.
