@@ -1,6 +1,6 @@
 # HoloTrust: should we acquire another hologram, or a better reference?
 
-**Microscopy Hackathon 3, challenge 3.20 "Trust the field".** Team **Phase Auditors** (solo entry). Video: _add link here_ · Two-page summary: [HoloTrust_project_summary.pdf](HoloTrust_project_summary.pdf). Built on the [DL4EM trustworthy-holography starter](https://github.com/DL4EM/michack3-trustworthy-holography) (MIT); the starter's README is kept as [STARTER_README.md](STARTER_README.md).
+**Microscopy Hackathon 3, challenge 3.20 "Trust the field".** Team **Phase Auditors** (solo entry). Video: (https://drive.google.com/file/d/1Csim6VhSPoYMeKUcV-MCggY-wkVsBUWo/view?usp=drive_link) · Two-page summary: [HoloTrust_project_summary.pdf](HoloTrust_project_summary.pdf). Built on the [DL4EM trustworthy-holography starter](https://github.com/DL4EM/michack3-trustworthy-holography) (MIT); the starter's README is kept as [STARTER_README.md](STARTER_README.md).
 
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Alif1831/HoloTrust/blob/main/notebooks/02_trust_the_field.ipynb)
 
